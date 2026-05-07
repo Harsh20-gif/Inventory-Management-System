@@ -53,3 +53,16 @@ Route::get('/admin/settings',          fn() => view('adminzone.settings.system-s
 
 /* --- Help --- */
 Route::get('/admin/help',              fn() => view('adminzone.help.user-guide'));
+
+/* ==========================================
+   WAREHOUSE STAFF ZONE
+   ========================================== */
+Route::get('/warehouse/dashboard',            fn() => view('warehousezone.dashboard'));
+Route::get('/warehouse/operations/receive',   fn() => view('warehousezone.operations.receive-goods'));
+Route::get('/warehouse/operations/put-away',  fn() => view('warehousezone.operations.put-away'));
+Route::get('/warehouse/operations/pick-pack', fn() => view('warehousezone.operations.pick-pack-ship'));
+Route::get('/warehouse/operations/transfer',  fn() => view('warehousezone.operations.stock-transfer'));
+Route::get('/warehouse/operations/count',     fn() => view('warehousezone.operations.stock-count'));
+Route::get('/warehouse/operations/view-stock',fn() => view('warehousezone.operations.view-stock'));
+Route::get('/warehouse/tasks',                fn() => view('warehousezone.my-tasks'));
+Route::get('/warehouse/profile',              fn() => view('warehousezone.my-profile'));
